@@ -31,12 +31,10 @@ Accuracy, Precision, F1-Score, Correlation Heatmap, Confusion Matrix, ROC
 
 ## Installation
 
-**NOTE: Use Python 3.11 for the install to work properly.**
-
 1. Clone the repository:
    ```bash
-   git clone https://github.com/nickhalterman/f1_dnf_predictor.git
-   cd f1-dnf-prediction
+   git clone https://github.com/nickhalterman/f1-dnf-predictor.git
+   cd f1-dnf-predictor
    ```
 
 2. Create and activate a virtual environment:
@@ -46,17 +44,12 @@ Accuracy, Precision, F1-Score, Correlation Heatmap, Confusion Matrix, ROC
    venv\Scripts\activate         # Windows
    ```
 
-3. Install dependencies:
+3. Install dependencies (includes Jupyter):
    ```bash
    pip install -r requirements.txt
    ```
 
-4. Install Jupyter:
-   ```bash
-   pip install jupyter
-   ```
-
-5. Launch Jupyter Notebook:
+4. Launch Jupyter Notebook:
    ```bash
    jupyter notebook
    ```
@@ -67,9 +60,9 @@ Accuracy, Precision, F1-Score, Correlation Heatmap, Confusion Matrix, ROC
 2. Run all cells in order.  
    The notebook will:
    - Load and clean the dataset  
-   - Train a Logisitc Regression model
-   - Evaluate their performance  
-   - Save the best model to `/src/model.joblib`
+   - Train a Logistic Regression model
+   - Evaluate its performance  
+   - Save the trained model to `/src/model.joblib`
 
 ## Model Prediction and Interactive Testing
 
@@ -100,7 +93,7 @@ The cell labeled **"Interactive DNF prediction with ipywidgets"** allows you to 
 | File | Description |
 |------|--------------|
 | `f1_dnf_predictor.ipynb` | Main Jupyter Notebook containing all code and analysis |
-| `src/model.joblib` | Saved trained model |
+| `src/model.joblib` | Saved trained model (created when you run the notebook; not stored in the repo)|
 | `data/f1_dnf.csv` | Dataset used for training and testing |
 | `requirements.txt` | List of dependencies |
 
