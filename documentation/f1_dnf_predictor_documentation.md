@@ -4,7 +4,7 @@
 
 **Western Governors University (WGU)**
 
-Nicholas Halterman (011576257)
+Nicholas Halterman
 
 # Part A - Letter of Transmittal
 
