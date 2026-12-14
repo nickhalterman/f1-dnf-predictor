@@ -43,6 +43,7 @@ The baseline model uses a random 80/20 split. Because a race team would predict 
 - The time-based split is a harder, more honest test. Training only on the modern era, with about a quarter of the data, did best: +17.4 points over the baseline and DNF recall up from 54% to 67%. Older eras had different failure patterns (distribution shift), so relevant data beat more data.
 
 **Limitations and next steps**
+- The label is stricter than official F1 rules: `target_finish = 1` only for drivers who finished on the lead lap, so lapped drivers count as DNFs. A future version would relabel from the official race status so only true retirements count.
 - The dataset has no weather or car reliability data, which drive many DNFs.
 - Driver age could be engineered from date of birth and race date (both are currently treated as text).
 - Next, compare tree-based models (random forest, XGBoost) against this logistic regression baseline.
